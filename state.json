@@ -1,6 +1,5 @@
 {
   "recentRecipeSlugs": [
-    "etli-nohut",
     "pirinc-pilavi",
     "patlican-musakka",
     "tavuk-sote",
@@ -11,7 +10,8 @@
     "domates-corbasi",
     "imam-bayildi",
     "taze-fasulye",
-    "menemen"
+    "menemen",
+    "kuzu-tandir"
   ],
   "recentTipTopics": [
     "limonu daha verimli sıkmak",
@@ -23,5 +23,5 @@
     "tavuğun kuru olmaması",
     "mercimeğin lapa olmaması"
   ],
-  "suggestionSeriesNo": 14
+  "suggestionSeriesNo": 15
 }
